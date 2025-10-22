@@ -1,6 +1,7 @@
 approvers:
   - bthurber
   - chr15p
+  - cdvultur
   - enriquebelarte
   - mresvanis
   - TomerNewman
@@ -9,6 +10,7 @@ approvers:
 reviewers:
   - bthurber
   - chr15p
+  - cdvultur
   - enriquebelarte
   - mresvanis
   - TomerNewman
